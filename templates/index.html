@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>WebProxy - Web Browser</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="logo">🌐 WebProxy</div>
+        <span class="status">ONLINE</span>
+    </header>
+
+    <main>
+
+        <h1>Browse the Web</h1>
+
+        <p class="subtitle">
+            Search and access supported websites.
+        </p>
+
+        <div class="panel">
+
+            <h2>🌍 Website URL</h2>
+
+            <form action="/open" method="POST">
+
+                <input
+                    type="url"
+                    name="url"
+                    placeholder="https://example.com"
+                    required
+                >
+
+                <button type="submit">
+                    Open Website →
+                </button>
+
+            </form>
+
+            <div class="separator"></div>
+
+            <h2>🔎 Web Search</h2>
+
+            <form action="/search" method="GET">
+
+                <input
+                    type="text"
+                    name="q"
+                    placeholder="Search anything..."
+                    required
+                >
+
+                <button type="submit" class="search-button">
+                    Search →
+                </button>
+
+            </form>
+
+        </div>
+
+        <p class="notice">
+            成人向けコンテンツを含む検索は、適法な範囲でご利用ください。
+            未成年者による利用は禁止です。
+        </p>
+
+    </main>
+
+    <footer>
+        WebProxy © 2026
+    </footer>
+
+</div>
+
+</body>
+</html>
